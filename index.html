@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Q3 Skills Test</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css " rel="stylesheet">
+</head>
+
+<style>
+.custom-navbar {
+background-color: #0d3b66;
+}
+
+</style>
+
+<body style="background-image: url('OBAN.JPEG'); background-size: cover; background-position: bottom center;">
+
+<nav class="navbar navbar-expand-sm navbar-dark custom-navbar">
+    <div class="container-fluid">
+        <a class="navbar-brand" href="#"><img src="OB LOGO.png" alt="logo" height="50px" width="50px"></a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mynavbar">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="mynavbar">
+
+            <ul class="navbar-nav me-auto">
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html" target="_self">REGISTER</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html" target="_self">LOG IN</a>
+                </li> 
+            </ul>
+
+
+            <form class="d-flex ms-auto" role="search">
+                <input class="form-control me-2" type="search" placeholder="Search">
+                <button class="btn btn-outline-primary" id="SEARCH" type="submit" onclick="Search()">Search</button>
+            </form>
+        </div>
+    </div>
+</nav>
+
+<form>
+<div class="container mt-5">
+<div class="card shadow p-4">
+<h2 class="text-center mb-4">Create an Account/Log in</h2>
+<div class="mb-3 mt-3">
+<label for="FIRST NAME">FIRST NAME</label>
+<input type="first Name" class="form-control" id="FIRST NAME" placeholder="First Name" name="FIRST NAME">
+</div>
+<div class="mb-3 mt-3">
+<label for="MIDDLE NAME">MIDDLE NAME</label>
+<input type="Middle Name" class="form-control" id="MIDDLE NAME" placeholder="Middle Name" name="MIDDLE NAME">
+</div>
+<div class="mb-3 mt-3">
+<label for="LAST NAME">LAST NAME</label>
+<input type="Last Name" class="form-control" id="LAST NAME" placeholder="Last Name" name="LAST NAME">
+</div>
+<div class="mb-3 mt-3">
+<label for="DATE OF BIRTH">DATE OF BIRTH</label>
+<input type="Date of Birth" class="form-control" id="DATE OF BIRTH" placeholder="Month/Day/Year" name="DATE OF BIRTH">
+</div>
+<div class="mb-3 mt-3">
+<label for="EMAIL ADDRESS">EMAIL ADDRESS</label>
+<input type="EMAIL ADDRESS" class="form-control" id="EMAIL ADRESS" placeholder="@gmail.com" name="EMAIL ADDRESS">
+</div>
+<div class="mb-3 mt-3">
+<label for="PASSWORD">PASSWORD</label>
+<input type="PASSWORD" class="form-control" id="PASSWORD" placeholder="Password" name="PASSWORD">
+</div>
+<div class="mb-3 mt-3">
+<label for="RE-ENTER PASSWORD">RE-ENTER PASSWORD</label>
+<input type="RE-ENTER PASSWORD" class="form-control" id="RE-ENTER PASSWORD" placeholder="Re-enter Password" name="RE-ENTER PASSWORD">
+</div>
+<div class="mb-3 mt-3">
+<label for="PHONE NUMBER">PHONE NUMBER</label>
+<input type="PHONE NUMBER" class="form-control" id="PHONE NUMBER" placeholder="(optional)" name="PHONE NUMBER">
+</div>
+<div class="mb-3 mt-3">
+<label for="PREVIOUS SCHOOL">PREVIOUS SCHOOL</label>
+<input type="PREVIOUS SCHOOL" class="form-control" id="PREVIOUS SCHOOL" placeholder="(optional)" name="PREVIOUS SCHOOL">
+</div>
+
+<div class="text-center mt-4">
+    <a href="https://policies.google.com/terms?hl=en-US">Terms & Conditions</a>
+</div>
+
+<div class="d-flex justify-content-between mt-3">
+<button type="reset" class="btn btn-secondary" id="CLEAR" onclick="Clear()">Clear</button>
+<button type="submit" class="btn btn-primary" id="CREATE" onclick="Create()">Create</button>
+
+</div>
+</div>
+</div>
+</form>
+
+<script>
+function Search() {
+let search = "Search";
+let available = false;
+if (available === false) {
+alert("There is no feature of that as of now");
+}
+}
+
+function Clear() {
+let reset = true;
+let message = "Are you sure you want to reset? You can't go back from this";
+if (reset === true) {
+alert(message);
+}
+}
+
+function Create() {
+let create = true;
+let message = "You have successfully created an account!";
+if (create === true) {
+alert(message);
+}
+}
+</script>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js "></script>
+</body>
+</html>
